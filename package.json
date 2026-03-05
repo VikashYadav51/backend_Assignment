@@ -1,0 +1,31 @@
+{
+  "name": "backend_task",
+  "version": "1.0.0",
+  "description": "Set up the backend task Assignment",
+  "keywords": [
+    "Node.js",
+    "Express.js",
+    "SQL",
+    "MongoDB",
+    "JWT",
+    "Hashing"
+  ],
+  "homepage": "https://github.com/VikashYadav51/backend_Assignment#readme",
+  "bugs": {
+    "url": "https://github.com/VikashYadav51/backend_Assignment/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/VikashYadav51/backend_Assignment.git"
+  },
+  "license": "ISC",
+  "author": "VIKASH YADAV",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "nodemon src/index.js"
+  },
+  "dependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
